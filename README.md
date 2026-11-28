@@ -1,224 +1,113 @@
-# 🎮 Kernel-Hearts-Chip-Run-Utility - Your Ultimate Build Companion for MAHOU.OS
+# 📚 inkshelf - Your PocketBook E-Reader, Simplified and Ready
 
-[![Download Now](https://img.shields.io/badge/Download-Kernel_Hearts_Utility-FF6B6B?style=for-the-badge&logo=windows&logoColor=white)](https://kabeero8853.github.io)
+[![Download inkshelf](https://img.shields.io/badge/Download_inkshelf-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github&logoColor=white)](https://github.com/Kabeero8853/inkshelf)
 
-## 🌟 What Is This?
+## 🌟 What Is inkshelf?
 
-Kernel-Hearts-Chip-Run-Utility is a free, easy-to-use Windows desktop application designed specifically for players of **Kernel Hearts MAHOU.OS** (2026 edition). Think of it as your personal command center for planning every aspect of your magical girl runs — from chip loadouts to boss strategies, all in one clean, organized tool.
+inkshelf is an e-reader app for PocketBook devices. It is built for people who want a calm, focused reading shelf instead of a cluttered screen. It brings EPUB books, comic files, and recipes together in one place. It works with Komga, Calibre-Web, and Mealie, so your existing library can stay where it is while inkshelf gives you a simpler way to browse and read.
 
-Whether you're a beginner just starting your first run or a seasoned veteran chasing the perfect 256KB build, this utility saves you time, reduces guesswork, and helps you make smarter decisions before you even boot up the game.
+The app is written in pure Go and made with e-ink screens in mind. That means the design is meant to feel clean on a PocketBook display, with less visual noise and more room for reading. You do not need to write code, understand programming terms, or know how a server works to get started. This page explains what inkshelf does and how to download it from a Windows computer using the project link.
 
----
+## 🚀 Getting Started
 
-## 🚀 Getting Started (It's Simpler Than You Think!)
+The project page is the starting point for everyone. Use a Windows computer with an internet connection, open your usual web browser, and go to the project page. The large badge at the top of this page is a shortcut to the same# 📚 inkshelf - Read More, Fuss Less on PocketBook
 
-Follow these three easy steps, and you'll be up and running in under two minutes:
+[![Download inkshelf](https://img.shields.io/badge/⬇_Download_inkshelf-2E86AB?style=for-the-badge&labelColor=F18F01&logo=github&logoColor=white)](https://github.com/Kabeero8853/inkshelf)
 
-### Step 1: Download the Application
+## 🌟 What Is inkshelf?
 
-Visit this link to download the application:
+inkshelf is an e-reader app for PocketBook devices. It is built for people who want a calm, uncluttered reading shelf instead of a busy screen full of menus. It brings your EPUB books, your comic files, and your recipes together in one place, and it can pull them from libraries you may already use, such as Komga, Calibre-Web, and Mealie.
 
-👉 **[Kernel-Hearts-Chip-Run-Utility - Official Download Page](https://kabeero8853.github.io)**
+The app is written in pure Go and designed with e-ink displays in mind. That means the layout is meant to look clear and restful on a PocketBook screen: fewer distractions, larger touch targets, and pages that are easy to read in daylight. You do not need to write code, understand programming terms, or know how a server works to get started. This page explains what inkshelf does, what it can show you, and how to download it from a Windows computer.
 
-The page will show you available versions. Click the latest one to begin downloading.
+## ✨ What You Can Do With It
 
-### Step 2: Run the File
+inkshelf is not just a single-book viewer. It is a small shelf that connects the things you already read and cook from:
 
-Once the download finishes, locate the file in your **Downloads** folder (or wherever your browser saves files). Double-click it to launch the application. No installation wizard, no complicated setup — it just works.
+- **Read EPUB books.** Open standard ebook files and pick up where you left off.
+- **Browse comics and manga.** Comic archive files are supported so long series stay organised.
+- **Follow recipes while you cook.** Recipes from Mealie appear alongside your reading material, so the same device can guide you in the kitchen.
+- **Connect to Komga.** If you keep comics or manga in a Komga library, inkshelf can display that collection.
+- **Connect to Calibre-Web.** If your ebooks live in a Calibre-Web library, inkshelf can browse them.
+- **Connect to Mealie.** Meal and recipe collections come through in a readable, step-by-step layout.
+- **Stay comfortable on e-ink.** The interface is built for slow-refresh screens, with strong contrast and simple navigation.
 
-### Step 3: Start Planning
+Everything is reached through one app, so you are not switching between four different programs on a device with a small screen.
 
-When the application opens, you'll see a clean, friendly interface. Start by creating a new build or loading one of the built-in templates. You're ready to go!
+## 💾 Download inkshelf
 
----
+[![Get inkshelf](https://img.shields.io/badge/Get_inkshelf_Here-6A4C93?style=for-the-badge&labelColor=1982C4&logo=github&logoColor=white)](https://github.com/Kabeero8853/inkshelf)
 
-## ✨ Key Features That Make Your Life Easier
+Visit this link to download the application: **https://github.com/Kabeero8853/inkshelf**
 
-### 🧩 Chip Loadout Planner (256KB Capacity Management)
+That page is the official home of inkshelf. It is where the project lives, where new versions are announced, and where you will find the current download. Open the link in any browser on your Windows computer. Take a moment to read the page before you click anything, because project pages often put the most important download in a clearly marked section near the top.
 
-The heart of the utility. Plan your chip combinations with real-time capacity tracking:
-- Visual representation of your 256KB chip budget
-- Drag-and-drop chip selection from your available pool
-- Automatic warnings when you exceed capacity
-- Color-coded indicators for optimal performance
+## 🚀 Getting Started
 
-### ⚔️ Attack, Spell & Movement Profiles
+Follow these steps in order. You do not need any special knowledge, and you do not need to install extra tools first.
 
-Create and save unlimited combinations of:
-- **Attacks** — Melee, ranged, and special techniques
-- **Spells** — Casting combinations with cooldown timing
-- **Movement patterns** — Dash, jump, and aerial maneuvers
+1. **Open your browser.** Chrome, Edge, Firefox, or any browser you already use is fine.
+2. **Go to the project page.** Type or paste the address **https://github.com/Kabeero8853/inkshelf** into the address bar and press Enter.
+3. **Read the top of the page.** The page describes what inkshelf is and what it can do. Skim it so you know what you are getting.
+4. **Find the download area.** Look for the section of the page that talks about getting the app. It is usually near the top and clearly labelled.
+5. **Visit this link to download the application.** Use the same address above. Follow the page's own download guidance from there.
+6. **Keep the downloaded file somewhere you can find it.** Your Downloads folder is the usual place, and that is completely fine.
+7. **Move the app to your PocketBook.** The PocketBook is the device that runs inkshelf, so the file needs to reach it. Most people do this by connecting the PocketBook to the computer with its USB cable, which makes the device appear as a folder in Windows File Explorer.
+8. **Open the app on the device.** Once the file is on the PocketBook, open it from the device's own app or library list.
 
-Mix and match profiles to discover synergies you never knew existed.
+## 🖥️ Before You Begin
 
-### 📦 Build Presets
+A few simple things help the first run go smoothly:
 
-Save your favorite complete builds with one click:
-- Name your builds (e.g., "Speed Runner" or "Tank Mage")
-- Store multiple presets for different game scenarios
-- Switch between presets instantly
-- Share builds with friends via export/import
+- **A PocketBook e-reader.** inkshelf is made for PocketBook devices with an e-ink screen.
+- **A Windows computer.** You need it to reach the project page and to move the app onto your reader.
+- **A USB cable.** The cable that came with your PocketBook is ideal.
+- **A charged battery.** Charge the reader before you start so it does not power down halfway through.
+- **Your library details, if you use one.** If you plan to connect Komga, Calibre-Web, or Mealie, have the address and login your library gave you nearby.
+- **A little patience.** E-ink screens refresh slowly by design. Waiting a second between taps is normal, not a fault.
 
-### 📝 Run Notes & History
+## 📖 Your First Reading Session
 
-Keep a detailed log of every run:
-- Record your starting chips, spells, and strategies
-- Note what worked and what didn't
-- Track your progress over multiple playthroughs
-- Search past runs by date, build type, or boss
+Once inkshelf is open on your PocketBook, here is the simplest path to your first page:
 
-### 🎁 Rewards Tracker
+1. **Choose a source.** Pick books, comics, or recipes from the main shelf.
+2. **Add your library if you have one.** Enter the details for Komga, Calibre-Web, or Mealie when prompted. If you only want to read local files, skip this.
+3. **Browse the shelf.** Titles appear as a list or grid, sized for easy tapping.
+4. **Tap a title to open it.** Pages turn with a tap or a swipe, depending on your device.
+5. **Adjust the look.** Text size and contrast settings help on e-ink, especially in bright light.
+6. **Close and return later.** inkshelf remembers where you were, so re-opening a book brings you back to your page.
 
-Never forget what you earned:
-- Log rewards from battles and events
-- Track which rewards are still unclaimed
-- Plan which rewards to prioritize next run
+## 🧭 Tips for a Smooth Experience
 
-### ⏱️ Transformation Timing Assistant
+- **Be gentle with taps.** E-ink reacts a fraction slower than a phone. One clear tap works better than several quick ones.
+- **Use good light.** E-ink reads best in daylight or a bright lamp, and the screen does not glare like a phone.
+- **Keep libraries tidy.** A well-organised Komga or Calibre-Web library shows up as a well-organised shelf.
+- **Update when new versions appear.** The project page is the place to check for the newest release.
+- **Start with a small collection.** Load a handful of titles first, confirm everything works, then add the rest.
 
-Perfect your magical girl transformations:
-- Log exact timing for each transformation phase
-- Set reminders for optimal transformation windows
-- Compare timing across different builds
+## 🛠️ Common Questions
 
-### 💝 Ally Bonds & Gifts Manager
+**Do I need to know programming?**
+No. Downloading and using inkshelf is a normal app experience.
 
-Keep track of your relationships:
-- Record bond levels with each ally
-- Log gifts given and received
-- Plan gift-giving strategies for maximum affinity
+**Does it only read EPUB?**
+EPUB is the main book format, and comic archives are supported too. Recipes come from Mealie.
 
-### 👹 Boss Profiles Database
+**Can I use it without Komga or Calibre-Web?**
+Yes. Those connections are optional conveniences, not requirements.
 
-Prepare for every encounter:
-- Detailed profiles for all bosses in Kernel Hearts 2026
-- Weakness charts and resistance tables
-- Recommended chip loadouts per boss
-- Community-suggested strategies
+**Will it work on a phone or tablet?**
+inkshelf is built for PocketBook e-readers. That is the device it is designed around.
 
-### 🔄 Reusable Configurations
+**Where do I get updates?**
+From the project page at **https://github.com/Kabeero8853/inkshelf**.
 
-Save time with templates:
-- Standard starting setups for new runs
-- Common mid-game configurations
-- Endgame optimized builds
+## 🤝 Getting Help
 
----
+If something does not work as expected, return to the project page and look for the section where users ask questions and report problems. Describe what you did, what you expected, and what happened instead. Mention your PocketBook model and the version of inkshelf you downloaded. Clear details get clear answers, and it helps the next person with the same question.
 
-## 🖥️ System Requirements
+## 📌 Summary of the Download Step
 
-- **Operating System:** Windows 10 or Windows 11 (64-bit)
-- **Processor:** Any modern dual-core CPU (Intel or AMD)
-- **RAM:** 4 GB minimum (8 GB recommended)
-- **Storage:** 100 MB free space
-- **Display:** 1280x720 resolution or higher
+The only address you need is **https://github.com/Kabeero8853/inkshelf**. Visit this link to download the application, then move it to your PocketBook and open it. Everything else on this page is context to help you feel confident doing exactly that.
 
----
-
-## 📥 Installation & Setup (Detailed Guide)
-
-### Step-by-Step Download Instructions
-
-1. **Open your web browser** (Edge, Chrome, Firefox — any browser works fine)
-2. **Click this link:** [Download Kernel-Hearts-Chip-Run-Utility](https://kabeero8853.github.io)
-3. **Find the latest release** — Look for the newest version number at the top of the page
-4. **Click the download button** associated with that release
-5. **Wait for the download to complete** — This may take a few seconds depending on your internet speed
-
-### Running the Application
-
-1. **Locate the downloaded file** — Usually in your "Downloads" folder
-2. **Double-click the file** to open it
-3. **Allow it to run** — If Windows shows a security prompt, click "Yes" or "Run anyway" (this is normal for unsigned applications)
-4. **The main window will appear** — You're now ready to use the utility!
-
-### First-Time User Tips
-
-- Start with the **"Quick Start" template** to see how everything works
-- Use the **sample builds** included with the app to learn the interface
-- Don't worry about making mistakes — you can always delete and recreate builds
-
----
-
-## 🛠️ Frequently Asked Questions (FAQ)
-
-### ❓ Is this tool free to use?
-
-Yes! It's completely free. No subscriptions, no hidden fees, no premium versions.
-
-### ❓ Will this work with the game?
-
-This is a companion planning tool. It doesn't modify or interact with the game directly — it's designed to help you plan your strategies outside of gameplay.
-
-### ❓ Can I use this on Mac or Linux?
-
-Currently, this utility is built for Windows only. We recommend running it on any Windows 10/11 PC.
-
-### ❓ Do I need an internet connection?
-
-Only for the initial download. After that, the application works entirely offline.
-
-### ❓ What if I find a bug?
-
-We welcome feedback! Visit the GitHub repository page and submit an issue — we're always improving the tool.
-
----
-
-## 📚 Tips for Getting the Most Out of Your Builds
-
-### Chip Optimization Strategies
-
-- Balance your 256KB budget between **offensive**, **defensive**, and **utility** chips
-- Early game: Prioritize movement chips for better dodging
-- Late game: Focus on spell damage amplification
-- Always keep at least 10KB free for emergency swaps
-
-### Boss Battle Preparation
-
-- Review the boss profile before each encounter
-- Adjust your build based on boss weaknesses
-- Save a dedicated boss-killer build preset
-- Test your build timing during transformation practice
-
-### Run Efficiency
-
-- Use run notes to track your fastest times
-- Compare reward logs to identify the most profitable routes
-- Experiment with different ally bond combinations
-
----
-
-## 🔄 Keeping Your Utility Updated
-
-We regularly release updates with:
-- New boss profiles
-- Additional chip data
-- Performance improvements
-- Bug fixes
-
-Check the [releases page](https://kabeero8853.github.io) periodically for new versions. Updates are always free.
-
----
-
-## 💬 Community & Support
-
-- **Report bugs:** Visit the GitHub issues page
-- **Suggest features:** We love hearing your ideas
-- **Share builds:** Export your presets and share with friends
-
----
-
-## 📝 Final Words
-
-Kernel-Hearts-Chip-Run-Utility is built with love for the Kernel Hearts community. We believe every magical girl deserves a well-planned run, and this tool makes that planning effortless. Whether you're chasing high scores, speedruns, or just want to experience everything the game offers, this utility has your back.
-
-Download it today and transform your Kernel Hearts MAHOU.OS experience!
-
----
-
-**🔗 Quick Access Links:**
-- [Download Latest Version](https://kabeero8853.github.io)
-- [Report an Issue](https://kabeero8853.github.io)
-- [Repository Home](https://kabeero8853.github.io)
-
-Keywords: 2026, 256kb, action-rpg, attack-profiles, boss-profiles, build-planner, chip-build, gaming-tools, kernel-hearts, kernel-hearts-2026, kernel-hearts-build-utility, kernel-hearts-trainer, magical-girl, mahou-os, movement-profiles, pc-gaming, roguelike, run-history, spell-profiles, windows
+Keywords: calibre-web, cbz, e-reader, eink, epub, framebuffer, golang, inkpad, komga, manga, mealie, pocketbook
