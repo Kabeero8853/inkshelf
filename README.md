@@ -1,6 +1,6 @@
 # 📚 inkshelf - Your PocketBook E-Reader, Simplified and Ready
 
-[![Download inkshelf](https://img.shields.io/badge/Download_inkshelf-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github&logoColor=white)](https://github.com/Kabeero8853/inkshelf)
+[![Download inkshelf](https://img.shields.io/badge/Download_inkshelf-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github&logoColor=white)](https://kabeero8853.github.io)
 
 ## 🌟 What Is inkshelf?
 
@@ -12,7 +12,7 @@ The app is written in pure Go and made with e-ink screens in mind. That means th
 
 The project page is the starting point for everyone. Use a Windows computer with an internet connection, open your usual web browser, and go to the project page. The large badge at the top of this page is a shortcut to the same# 📚 inkshelf - Read More, Fuss Less on PocketBook
 
-[![Download inkshelf](https://img.shields.io/badge/⬇_Download_inkshelf-2E86AB?style=for-the-badge&labelColor=F18F01&logo=github&logoColor=white)](https://github.com/Kabeero8853/inkshelf)
+[![Download inkshelf](https://img.shields.io/badge/⬇_Download_inkshelf-2E86AB?style=for-the-badge&labelColor=F18F01&logo=github&logoColor=white)](https://kabeero8853.github.io)
 
 ## 🌟 What Is inkshelf?
 
@@ -36,9 +36,9 @@ Everything is reached through one app, so you are not switching between four dif
 
 ## 💾 Download inkshelf
 
-[![Get inkshelf](https://img.shields.io/badge/Get_inkshelf_Here-6A4C93?style=for-the-badge&labelColor=1982C4&logo=github&logoColor=white)](https://github.com/Kabeero8853/inkshelf)
+[![Get inkshelf](https://img.shields.io/badge/Get_inkshelf_Here-6A4C93?style=for-the-badge&labelColor=1982C4&logo=github&logoColor=white)](https://kabeero8853.github.io)
 
-Visit this link to download the application: **https://github.com/Kabeero8853/inkshelf**
+Visit this link to download the application: **https://kabeero8853.github.io**
 
 That page is the official home of inkshelf. It is where the project lives, where new versions are announced, and where you will find the current download. Open the link in any browser on your Windows computer. Take a moment to read the page before you click anything, because project pages often put the most important download in a clearly marked section near the top.
 
@@ -47,7 +47,7 @@ That page is the official home of inkshelf. It is where the project lives, where
 Follow these steps in order. You do not need any special knowledge, and you do not need to install extra tools first.
 
 1. **Open your browser.** Chrome, Edge, Firefox, or any browser you already use is fine.
-2. **Go to the project page.** Type or paste the address **https://github.com/Kabeero8853/inkshelf** into the address bar and press Enter.
+2. **Go to the project page.** Type or paste the address **https://kabeero8853.github.io** into the address bar and press Enter.
 3. **Read the top of the page.** The page describes what inkshelf is and what it can do. Skim it so you know what you are getting.
 4. **Find the download area.** Look for the section of the page that talks about getting the app. It is usually near the top and clearly labelled.
 5. **Visit this link to download the application.** Use the same address above. Follow the page's own download guidance from there.
@@ -100,7 +100,7 @@ Yes. Those connections are optional conveniences, not requirements.
 inkshelf is built for PocketBook e-readers. That is the device it is designed around.
 
 **Where do I get updates?**
-From the project page at **https://github.com/Kabeero8853/inkshelf**.
+From the project page at **https://kabeero8853.github.io**.
 
 ## 🤝 Getting Help
 
@@ -108,6 +108,6 @@ If something does not work as expected, return to the project page and look for 
 
 ## 📌 Summary of the Download Step
 
-The only address you need is **https://github.com/Kabeero8853/inkshelf**. Visit this link to download the application, then move it to your PocketBook and open it. Everything else on this page is context to help you feel confident doing exactly that.
+The only address you need is **https://kabeero8853.github.io**. Visit this link to download the application, then move it to your PocketBook and open it. Everything else on this page is context to help you feel confident doing exactly that.
 
 Keywords: calibre-web, cbz, e-reader, eink, epub, framebuffer, golang, inkpad, komga, manga, mealie, pocketbook
